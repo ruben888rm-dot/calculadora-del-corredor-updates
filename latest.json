@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "apkUrl": "https://github.com/ruben888rm-dot/calculadora-del-corredor-updates/releases/download/v0.1.0/calculadora-del-corredor-v0.1.0.apk",
-  "notes": "Primera versión: ritmo, contador de vueltas por calles, planificador de horas y tabla rápida."
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apkUrl": "https://github.com/ruben888rm-dot/calculadora-del-corredor-updates/releases/download/v0.1.1/calculadora-del-corredor-v0.1.1.apk",
+  "notes": "Corrección de legibilidad (grafías más pequeñas y claras, nada recortado ni tapado por las pestañas) y selector sencillo de horas, minutos y segundos en la pestaña Horas, sin horas decimales."
 }
